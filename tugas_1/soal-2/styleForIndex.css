@@ -1,0 +1,138 @@
+/* Reset dasar */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+.button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* ID Card Styling */
+.id-card {
+    width: calc(33.33% - 20px); /* Maksimal 3 per baris */
+    background: white;
+    border: 2px solid #007bff;
+    border-radius: 15px;
+    padding: 15px;
+    color: #333;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.id-card:hover {
+    transform: scale(1.05);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.rating {
+    background: yellow;
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 14px;
+    color: black;
+}
+
+.position {
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.profile-pic {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #007bff;
+    margin: 10px 0;
+}
+
+.card-body h3 {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.card-body p {
+    font-size: 14px;
+    margin: 3px 0;
+    text-align: left;
+    padding: 0 10px;
+}
+
+.card-footer {
+    margin-top: 10px;
+}
+
+.button.small {
+    background: #ffcc00;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.button.small:hover {
+    background: #ffaa00;
+}
+
+/* RESPONSIVE LAYOUT */
+@media screen and (min-width: 1024px) {
+    .card-container {
+        justify-content: space-between;
+    }
+    .id-card {
+        width: calc(33.33% - 20px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .id-card {
+        width: calc(50% - 20px); /* 2 kartu per baris */
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .id-card {
+        width: 100%; /* 1 kartu per baris */
+    }
+}

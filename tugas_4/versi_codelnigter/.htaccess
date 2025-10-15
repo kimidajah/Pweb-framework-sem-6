@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteBase /2025/Semester_6/Pweb_Framework/tugas_4/versi_codelnigter/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]

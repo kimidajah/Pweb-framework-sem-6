@@ -1,0 +1,58 @@
+[
+    {
+        "nama_event": "bedah buku",
+        "tanggal": "2025-06-08",
+        "price": "25000",
+        "tempat": "umbandung",
+        "no": "1"
+    },
+    {
+        "nama_event": "seminar teknologi",
+        "tanggal": "2025-07-15",
+        "price": "50000",
+        "tempat": "gedung serbaguna",
+        "no": "2"
+    },
+    {        "nama_event": "workshop coding",
+        "tanggal": "2025-08-20",
+        "price": "75000",
+        "tempat": "kampus IT",
+        "no": "3"
+    },
+    {        "nama_event": "konser musik",
+        "tanggal": "2025-09-10",
+        "price": "100000",
+        "tempat": "lapangan terbuka",
+        "no": "4"
+    },
+    {        "nama_event": "pameran seni",
+        "tanggal": "2025-10-05",
+        "price": "30000",
+        "tempat": "galeri seni",
+        "no": "5"
+    },
+    {        "nama_event": "pelatihan bisnis",
+        "tanggal": "2025-11-12",
+        "price": "60000",
+        "tempat": "kantor pusat",
+        "no": "6"
+    },
+    {        "nama_event": "festival kuliner",
+        "tanggal": "2025-12-01",
+        "price": "20000",
+        "tempat": "taman kota",
+        "no": "7"
+    },
+    {        "nama_event": "seminar kesehatan",
+        "tanggal": "2025-01-15",
+        "price": "40000",
+        "tempat": "auditorium",
+        "no": "8"
+    },
+    {        "nama_event": "kelas yoga",
+        "tanggal": "2025-02-20",
+        "price": "30000",
+        "tempat": "studio yoga",
+        "no": "9"
+    }
+]
